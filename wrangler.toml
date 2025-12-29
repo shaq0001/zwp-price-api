@@ -1,0 +1,13 @@
+name = "zwp-gold-price-fetcher"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+# --- 1. KV Database Setup ---
+[[kv_namespaces]]
+binding = "PRICES_KV"
+id = "ef61132b85164916b78b798c08263e1b" 
+
+# --- 2. Cron Trigger Setup (Runs every minute) ---
+[triggers]
+#crons = ["* * * * *"]
+crons = ["0 */1 * * *"]

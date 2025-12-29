@@ -1,0 +1,28 @@
+# --- Cloudflare Workers ---
+# Local development state and cache (Wrangler v3+)
+.wrangler/
+
+# Local secrets (NEVER commit these)
+.dev.vars
+
+# Build output (if you use a build step)
+dist/
+worker/
+
+# --- Node.js ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# --- System & OS ---
+.DS_Store
+Thumbs.db
+
+# --- IDEs (Optional) ---
+.idea/
+.vscode/
+*.swp
+*.swo
