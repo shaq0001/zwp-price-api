@@ -11,6 +11,6 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "wrangler": "^4.54.0"
+    "wrangler": "^4.59.1"
   }
 }
